@@ -1,5 +1,7 @@
 
 
+# First Platoon
+
 
 <table>
   <tr>
@@ -166,26 +168,14 @@
    <td>69
    </td>
   </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
+</table>
+
+
+
+# Second Platoon 
+
+
+<table>
   <tr>
    <td>
    </td>
@@ -350,26 +340,14 @@
    <td>69
    </td>
   </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
+</table>
+
+
+
+# Third Platoon
+
+
+<table>
   <tr>
    <td>
    </td>
@@ -534,26 +512,14 @@
    <td>69
    </td>
   </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
+</table>
+
+
+
+# Arrow
+
+
+<table>
   <tr>
    <td>
    </td>
@@ -616,26 +582,14 @@ ARROW</p>
    <td>69
    </td>
   </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
+</table>
+
+
+
+# Outlaw
+
+
+<table>
   <tr>
    <td>
    </td>
@@ -698,26 +652,14 @@ OUTLAW</p>
    <td>69
    </td>
   </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
+</table>
+
+
+
+# HHC
+
+
+<table>
   <tr>
    <td>
    </td>
