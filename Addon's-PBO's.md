@@ -11,8 +11,6 @@ Adds a menu for server admins
 
 # AI 
 
-
-
 * Custom AI (east, west, Independent, civilian)Spawners,3den and Zeus
 * AI garrison function , 3den
 * AI hunt module, 3den
@@ -24,11 +22,6 @@ Adds a menu for server admins
 Prevents AI from shooting instantly after a vehicle disembark by playing reload action.
 
 
-# Arcadian
-
-Arcadian GT is an optional modified [CUP](http://cup-arma3.org/) SUV that features, by Theseus Services
-
-
 # Auto Test
 
 Test scripts for missions
@@ -37,8 +30,6 @@ Test scripts for missions
 # Back_to_game
 
 Arma can crash randomly, internet connections may break, power shortages and other random accidents may happen. This addon allows players to teleport back to action after reconnecting.
-
-
 
 * Disable addon functionality
 * Teleport to group leader
@@ -51,14 +42,9 @@ Arma can crash randomly, internet connections may break, power shortages and oth
 Custom Backpacks, and configures contact radio packs to work with TFAR
 
 
-# 
-
-
 # Ballistics
 
 Changes various ballistics behaviour:
-
-
 
 * Reduces excessive 40mm smoke shell bounciness.
 
@@ -103,25 +89,11 @@ Admin chat commands
 Shared functions
 
 
-# Com_cup_vehicles
-
-Compatibility for CUP Vehicles. Adds radio to some CUP vehicles
-
- 
-
 
 # Core
 
 Core mod macros
 
-
-# Cup_ace_hearing
-
-Adds ACE3 Hearing support to headgear from CUP mod 
-
-Cup_units_nouniformrestrictions
-
-Allows universal usage (no side restrictions) of uniforms from CUP Units.
 
 
 # Curator
@@ -143,9 +115,7 @@ Sets  server difficulty from the mod
 
 # Equipment
 
-
-
-* Arsonal Scripts 
+* Arsenal Scripts 
 * Custom ACE arsenal groups
 * Custom loadouts per slot
 
@@ -184,16 +154,6 @@ Handles friendly fire incident logging.
 # fries
 
 Automatically adds FRIES to supported helicopters if ACE Fast Roping is loaded.
-
-
-# gear
-
-Custom Gear
-
-
-# glasses
-
-Blind folds and other custom glasses
 
 
 # grass
@@ -285,8 +245,6 @@ Custom textures, and media
 
 # medical
 
-
-
 * Medical items like stethoscope or refill packs.
 * Medical dressing station.
 * Medical crates.
@@ -296,11 +254,6 @@ Custom textures, and media
 # modules
 
 Custom 3den modules, sounds ect.
-
-
-# mrap
-
-Custom DPSO MRAP’s (logo’s) 
 
 
 # nightvision
@@ -314,16 +267,7 @@ Zeus Module to set pre configured AI patrols
 
 
 # player
-
-
-    
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image1.png "image_tooltip")
-
-
+ 
 Sets Players configs,
 
 
@@ -353,13 +297,6 @@ By QUIKSILVER
 # quickactions
 
 Adds action menu actions to ACE fast roping and ACE explosives.
-
-
-# rankrole
-
-Sets players in game ranks and ace traits
-
-
 
 
 # ratelmarker
@@ -438,8 +375,6 @@ Improves sling-loading performance by changing locality of the sling-loaded obje
 
 # smoke
 
-
-
 * Customized smoke particles, little bit smaller than Splendid Smoke but with more even horizontal spread
 * Lower smoke intervals for some destruction smokes for better performance without much fidelity loss. 
 
@@ -490,8 +425,6 @@ A Halo Drop Script
 
 Adds 
 
-
-
 * set an AI to a triage state via hold add actions
 * set pop up targets to fall when hit and then up on laptop command.
 
@@ -501,37 +434,18 @@ Adds
 Increases the scale of the UI Box for Briefings.
 
 
-# uniform
-
-Custom DPSO Uniforms
-
-
 # units
 
 Custom DPSO Units
-
-
-# variants_cup
-
-Adds additional textured variants of assets from [CUP]
-
-
 
 
 # vehicles
 
 Adds 3den/zeus
 
-
-
 * Service module
 * Rearm module
 * Repair module 
-
-
-# vests
-
-Custom vanilla DPSO Vests 
 
 
 # warlords
